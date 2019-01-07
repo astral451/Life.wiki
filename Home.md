@@ -8,3 +8,5 @@ Future plans :
 * right click erase
 * decoupled update and cell growth 
 * algorithm tuning
+
+[[Usage Page|Usage]]

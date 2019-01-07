@@ -1,0 +1,3 @@
+The UI is made up of one main grid section in the lower area, and controls for that grid just above it.  Playing, Pause, Reset is controlled from a Menu above the controls. 
+
+The main use is to create a pattern in the grid area, and hit Play.  This walks through Conway's algorithm.  The variables of grid size and Life duration are manageable in the controls section.  Changing the Life Duration is a way to create more interesting patterns.

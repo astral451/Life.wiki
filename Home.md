@@ -5,7 +5,6 @@ Currently it is functional with only version 5 of qt.
 
 Future plans :
 * save states 
-* right click erase
 * decoupled update and cell growth 
 * algorithm tuning
 
